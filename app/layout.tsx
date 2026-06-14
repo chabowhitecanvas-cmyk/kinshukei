@@ -15,6 +15,12 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "金種計算機",
   description: "金種別に枚数を入力して合計金額を計算します",
+  manifest: "/manifest.json",
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "default",
+    title: "金種計算機",
+  },
 };
 
 export default function RootLayout({
